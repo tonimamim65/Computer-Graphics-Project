@@ -1,2 +1,17 @@
 # Computer-Graphics-Project
-It's an C++ OpenGL GLUT 'Smart Animated Park Themed' Project with Environment changing ,waterfall on well, leaves falldown ,ball,ducks,hot air ballon,building lights, lamp lights ,environtment color changing many animations did .Also key movement for boat ,environtment appears here.There Are many park eliments on this scene.
+
+It is an C++ OpenGL GLUT 'Smart Animated Park Themed' Project. 
+
+### Features
+* Environment changing system
+* Waterfall on a well
+* Leaves falling down
+* Ball, ducks, and a hot air balloon
+* Building lights and lamp lights
+* Environment color-changing animations
+* Key movement controls for the boat
+
+### How to Run the Project
+1. Install Code::Blocks IDE
+2. Configure the GLUT/OpenGL libraries in your compiler settings.
+3. Open `CG Project.cpp` and click Build and Run.
